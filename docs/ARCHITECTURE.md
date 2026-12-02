@@ -1,6 +1,6 @@
 # Snowflake Data Sharing and Marketplace - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 2edefc322*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -22,15 +22,9 @@ the document makes no claim about that.
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    setup["00 setup - SQL, SYSADMIN"] -->|creates| base[("SHARING_SHARING_ANALYTICS.MARTS - Snowflake tables")]
-    base -->|exposed through| share["01 share - CREATE SHARE, GRANT TO SHARE"]
-    base -->|aggregated by| view["02 secure view - CREATE SECURE VIEW"]
-    view -.->|granted to, commented out| share
-    share -->|mounted by| consumer["03 consumer database - CREATE DATABASE FROM SHARE"]
-    consumer -->|opened to local roles by| gov["04 imported privileges - GRANT IMPORTED PRIVILEGES"]
-```
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
+
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 Solid arrows are what script 00 to 02 actually execute; scripts 03 and 04 are written as comments for a second account.
 Nothing is copied: the consumer database reads the provider's storage (stated in the tutorial).
