@@ -156,8 +156,8 @@ platform.
 
 - [Secure Data Sharing Documentation](https://docs.snowflake.com/en/user-guide/data-sharing-intro)
 - [Snowflake Marketplace](https://app.snowflake.com/marketplace)
-- [Quick Start - Getting Started with Data Sharing](https://quickstarts.snowflake.com/guide/getting_started_with_data_sharing/)
-- [Data Clean Rooms](https://docs.snowflake.com/en/user-guide/cleanrooms)
+- [Snowflake docs - Secure Data Sharing](https://docs.snowflake.com/en/user-guide/data-sharing-intro)
+- [Data Clean Rooms](https://docs.snowflake.com/en/user-guide/cleanrooms/introduction)
 
 ## ⚠️ Disclaimer
 
